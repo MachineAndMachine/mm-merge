@@ -1,0 +1,10 @@
+{
+  "name": "MM-MERGE",
+  "short_name": "MM-MERGE",
+  "description": "MachineMachine Arcade — drop, merge, big violet blob. Music by NoBanks.",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000"
+}
